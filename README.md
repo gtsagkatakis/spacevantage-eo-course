@@ -1,27 +1,8 @@
-# AI/ML for Earth Observation: course exercises
-
-Notebooks and data for the exercises of the course "AI/ML for Earth Observation",
-developed for the SpaceVantage project (co-funded by the European Union).
-
-Grigorios Tsagkatakis, University of Crete and FORTH-ICS
-
-## Exercise 3: Classify crop type from a Sentinel-2 season
-
-Train an LSTM and a transformer on Sentinel-2 time series of field parcels in
-Brittany, France, and compare them on a region the models have not seen.
-
-[Open in Colab](https://colab.research.google.com/github/gtsagkatakis/spacevantage-eo-course/blob/main/Exercise_3_BreizhCrops_subset.ipynb)
-
-| File | Purpose |
-|---|---|
-| `Exercise_3_BreizhCrops_subset.ipynb` | The exercise |
-| `breizhcrops_subset.npz` | The data (see Releases) |
-| `BreizhCrops_make_subset.ipynb` | How the data file was produced |
-
-## The data file
+# BreizhCrops subset
 
 `breizhcrops_subset.npz` is a subset of the BreizhCrops dataset (2017, Sentinel-2
-L1C, top-of-atmosphere reflectance averaged over each parcel).
+L1C, top-of-atmosphere reflectance averaged over each field parcel), prepared for
+the course "AI/ML for Earth Observation".
 
 - Training: 20,000 parcels from region FRH01
 - Test: 10,000 parcels from region FRH04
